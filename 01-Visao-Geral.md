@@ -7,17 +7,16 @@ Alabaster Dawn é um jogo de ação 2D construído sobre uma engine interna cham
 ## A stack técnica
 
 ```
-┌─────────────────────────────────────────────┐
+┌──────────────────────────────────────────────┐
 │  NW.js  (Chromium + Node.js no mesmo runtime)│
 │                                              │
-│  ┌────────────────────────────────────────┐ │
-│  │  terra/index.html                      │ │
-│  │    └─ carrega terra/dist/bundle.js     │ │
-│  │         (engine Terra + jogo,          │ │
-│  │          ~12 MB, webpack, NÃO minifi-  │ │
-│  │          cado — nomes preservados)     │ │
-│  └────────────────────────────────────────┘ │
-└─────────────────────────────────────────────┘
+│  ┌────────────────────────────────────────┐  │
+│  │  terra/index.html                      │  │
+│  │    └─ carrega terra/dist/bundle.js     │  │
+│  │         (engine Terra + jogo,          │  │
+│  │          ~12 MB, webpack)              │  │
+│  └────────────────────────────────────────┘  │
+└──────────────────────────────────────────────┘
 ```
 
 Pontos importantes dessa stack:
@@ -42,8 +41,6 @@ Alabaster Dawn/
 │   ├── index.html  main.js  serviceworker.js  manifest.json
 ├── mods/                     ← mods empacotados (*.mod.zip)
 │   └── keyboard-only.mod.zip
-└── dev mods/                 ← projetos de mod em desenvolvimento
-    ├── Jetpack/  Timer/  keyboard-only/
 ```
 
 ## Onde o Project Selene entra
