@@ -1,6 +1,6 @@
 # 09 — Exemplo: Mod Complexo (Keyboard Only)
 
-O **Keyboard Only** é um mod grande e real: torna o jogo 100% jogável só com teclado (lock-on estilo Devil May Cry, aim stance tank, navegação por teclado nos menus, interação sem mouse, etc.). Ele mostra como **escalar** a arquitetura quando um mod cresce.
+O **Keyboard Only** é um mod grande e real: torna o jogo 100% jogável só com teclado (lock-on , aim stance tank, navegação por teclado nos menus, interação sem mouse, etc.). Ele mostra como **escalar** a arquitetura quando um mod cresce.
 
 > Código-fonte: `dev mods/keyboard-only/`. Esta página é um tour pela arquitetura, não um passo a passo.
 
